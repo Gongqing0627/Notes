@@ -4,7 +4,7 @@
 $$
 Q = XW_Q, \quad K = XW_K, \quad V = XW_V
 $$
-
+![](assets/Pasted%20image%2020261202191607.png)
 
 
 
